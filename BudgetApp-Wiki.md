@@ -1,5 +1,3 @@
-# BudgetApp Wiki
-
 ## Overview
 
 BudgetApp is a desktop application for creating and managing commercial budgets. It is built with Python and PySide6, supports a local SQLite database and a remote MySQL database, and provides a bilingual Spanish/English interface.
